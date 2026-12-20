@@ -6,9 +6,15 @@ namespace UCB_Forum.Server.Controllers;
 [Route("api/[controller]")]
 public class HealthController : ControllerBase
 {
-    [HttpGet]
-    public ActionResult<object> Get()
-    {
-        return Ok(new { status = "healthy", service = "UCB Forum API" });
-    }
+  [HttpGet]
+  public ActionResult<object> Get()
+  {
+    return Ok(new { status = "healthy", service = "UCB Forum API" });
+  }
+
+  [HttpHead]
+  public ActionResult Head()
+  {
+    return Ok();
+  }
 }
